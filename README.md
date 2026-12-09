@@ -4,7 +4,9 @@ Portfólio cinematográfico de edição de vídeo, publicado em https://portfoli
 
 ## Estrutura
 
-- `index.html`: site estático completo, com estilos e scripts embutidos.
+- `index.html`: estrutura e conteúdo da página.
+- `css/styles.css`: estilos, layout e animações.
+- `js/main.js`: dados dos vídeos e interações da galeria.
 
 ## Publicação
 
