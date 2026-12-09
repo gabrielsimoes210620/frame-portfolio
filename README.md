@@ -8,6 +8,6 @@ Portfólio cinematográfico de edição de vídeo, publicado em https://portfoli
 
 ## Publicação
 
-O projeto será conectado ao Vercel pelo GitHub. Pushes para `main` atualizam o deploy de produção automaticamente.
+O projeto está conectado à Vercel pelo GitHub. Commits na branch `main` atualizam o deploy de produção automaticamente.
 
 Os vídeos e prévias carregam de links compartilhados do Google Drive; esses links devem permanecer públicos para os visitantes.
